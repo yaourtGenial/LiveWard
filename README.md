@@ -16,7 +16,7 @@
 
 ---
 
-Je regarde les matchs de League of Legends sur le téléphone, souvent avec une autre appli ouverte. LiveWard affiche le score en direct dans une **bulle flottante** au-dessus de tout le reste, se lance tout seul avant les matchs que je suis, et passe en **Live Update** dans la barre d'état sur Android 16 et plus.
+LiveWard affiche le score des matchs LoL Esports en direct dans une **bulle flottante** au-dessus des autres applis, démarre automatiquement avant les matchs suivis et passe en **Live Update** dans la barre d'état sur Android 16 et plus.
 
 <p align="center">
   <img src="images/06-bulle.png" width="360" alt="Bulle flottante : LOS 1–1 Team Liquid, game 3, 6–2 aux kills, 27:12">
@@ -78,7 +78,7 @@ L'APK signé est dans les [Releases](../../releases). Android 8.0 minimum.
 
 ## Code source
 
-Le code est dans un dépôt privé. Je le montre volontiers sur demande.
+Code source privé, disponible sur demande.
 
 ---
 
